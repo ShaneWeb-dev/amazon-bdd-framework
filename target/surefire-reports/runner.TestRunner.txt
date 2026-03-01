@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 90.82 s <<< FAILURE! -- in runner.TestRunner
+Amazon Add To Cart.User searches and adds product to cart -- Time elapsed: 90.70 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element found by By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] h2 a, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"div.s-main-slot div[data-component-type='s-search-result'] h2 a"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '12.6', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: /var/folders/gm/dm6h5fyj6x7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50607}, goog:processID: 3572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50607/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7c916ca8a3849cff6c31fb55b780d294
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+	at pages.AmazonPage.selectFirstProduct(AmazonPage.java:44)
+	at stepdefinitions.AmazonSteps.selectProduct(AmazonSteps.java:24)
+	at ✽.User selects the first product(file:///Users/shanendobela/IdeaProjects/amazon-bdd-framework/src/test/resources/features/add_to_cart.feature:6)
+
